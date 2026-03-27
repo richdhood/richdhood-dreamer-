@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RichdHood-Dreamer</title>
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --text: #f5f5f5;
+      --accent: #7c5cff;
+      --muted: #999;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      width: 100%;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+    }
+
+    .tagline {
+      color: var(--accent);
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 25px;
+      margin-bottom: 20px;
+      border-radius: 14px;
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    h2 {
+      margin-bottom: 10px;
+    }
+
+    .accent-line {
+      width: 50px;
+      height: 3px;
+      background: var(--accent);
+      margin: 10px auto 20px;
+    }
+
+    p {
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .project {
+      text-align: left;
+      margin-bottom: 15px;
+      padding: 10px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .project strong {
+      color: var(--text);
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>RichdHood-Dreamer</h1>
+    <div class="tagline">Dreaming. Building. Becoming.</div>
+
+    <!-- About -->
+    <div class="card">
+      <h2>About Me</h2>
+      <div class="accent-line"></div>
+      <p>
+        I’m RichdHood-Dreamer — a visionary focused on building a better future from the ground up.
+        <br><br>
+        I’m currently on a journey of learning, growing, and exploring opportunities in tech and self-development. 
+        I didn’t start with everything figured out, but I chose to start anyway—and that’s what matters.
+        <br><br>
+        I believe in discipline, consistency, and thinking beyond limits. My goal is to create something meaningful, 
+        achieve financial freedom, and become the best version of myself while inspiring others to do the same.
+      </p>
+    </div>
+
+    <!-- Projects -->
+    <div class="card">
+      <h2>Projects</h2>
+      <div class="accent-line"></div>
+
+      <div class="project">
+        <strong>My First Website</strong>
+        <p>A personal website built with HTML & CSS as part of my learning journey.</p>
+      </div>
+
+      <div class="project">
+        <strong>Coming Soon</strong>
+        <p>More projects are on the way as I continue to grow and build.</p>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="card">
+      <h2>Contact</h2>
+      <div class="accent-line"></div>
+      <p>Email: yourname@email.com</p>
+      <p>Twitter: <a href="#">@yourhandle</a></p>
+    </div>
+
+    <div class="footer">
+      © 2026 RichdHood-Dreamer
+    </div>
+  </div>
+</body>
+</html>
